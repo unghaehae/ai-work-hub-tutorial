@@ -1,0 +1,14 @@
+services:
+  flask:
+    build: ./flask
+    container_name: ai_hub_day03_flask
+    restart: unless-stopped
+    ports:
+      - "${FLASK_BIND_ADDRESS:-127.0.0.1}:${FLASK_PORT:-50010}:5000"
+    environment:
+      TZ: Asia/Seoul
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:5000/health', timeout=3).close()"]
+      interval: 15s
+      timeout: 5s
+      retries: 3
