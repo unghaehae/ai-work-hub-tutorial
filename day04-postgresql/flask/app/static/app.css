@@ -1,0 +1,44 @@
+/* Tabler 스타일을 보완하며 CDN 접속이 불가할 때도 기본 화면을 표시합니다. */
+* { box-sizing: border-box; }
+body { margin: 0; background: #f5f7fb; color: #182433; font: 14px/1.5 system-ui, -apple-system, sans-serif; }
+.container-xl { width: min(1120px, calc(100% - 32px)); margin: 24px auto; }
+.page-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 20px; }
+.page-heading h1 { margin: 0; font-size: 25px; font-weight: 600; }
+.demo-label { padding: 5px 10px; border: 1px solid #d7e2ef; color: #426381; border-radius: 5px; font-size: 12px; background: #fff; }
+.card { border: 1px solid #e3e8ef; border-radius: 8px; background: #fff; overflow: hidden; }
+.card-header { padding: 16px 20px; border-bottom: 1px solid #e9edf2; }
+.card-title { margin: 0; font-size: 16px; font-weight: 600; }
+.card-body { padding: 20px; }
+.mb-4 { margin-bottom: 24px; }
+.mt-3 { margin-top: 16px; }
+.form-grid { display: grid; gap: 16px; margin-bottom: 16px; }
+.form-grid-main { grid-template-columns: 2fr 1fr 1fr; }
+.form-grid-dates { grid-template-columns: repeat(4, 1fr); }
+.form-label { display: block; margin-bottom: 6px; font-weight: 500; }
+.form-control, .form-select { display: block; width: 100%; min-height: 38px; border: 1px solid #cfd8e3; border-radius: 5px; background-color: white; padding: 8px 10px; color: #182433; font: inherit; }
+textarea.form-control { resize: vertical; }
+.btn { border-radius: 5px; border: 1px solid #bcc7d5; background: #fff; padding: 8px 14px; cursor: pointer; font: inherit; }
+.btn-primary { color: #fff; background: #066fd1; border-color: #066fd1; }
+.btn-outline-secondary { color: #4a6078; }
+.action-row { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.text-secondary { color: #596b7e; font-size: 12px; }
+.table-responsive { overflow: auto; }
+.table { width: 100%; min-width: 720px; border-collapse: collapse; margin: 0; }
+.table th, .table td { text-align: left; padding: 12px 16px; border-bottom: 1px solid #e8edf3; white-space: nowrap; }
+.table th { background: #f7f9fc; color: #566a80; font-size: 12px; }
+.table tbody tr:last-child td { border-bottom: 0; }
+.table a { color: #066fd1; }
+.status-pill { color: white; display: inline-block; padding: 2px 8px; border-radius: 5px; font-size: 12px; }
+.status-active { background: #066fd1; }
+.status-complete { background: #26864a; }
+.notice { padding: 12px; border-radius: 5px; margin-bottom: 16px; }
+.notice-success { color: #185d35; background: #ebf8ef; }
+.notice-error { color: #8b2533; background: #fff0f0; }
+[hidden] { display: none !important; }
+@media (max-width: 720px) {
+    .container-xl { width: calc(100% - 20px); margin: 12px auto; }
+    .form-grid-main, .form-grid-dates { grid-template-columns: 1fr 1fr; }
+    .form-grid-main > div:first-child { grid-column: 1 / -1; }
+    .action-row { align-items: flex-start; flex-direction: column; }
+    .card-body { padding: 14px; }
+}
